@@ -26,4 +26,5 @@ All outputs are written inside each project's `outputs/` directory. Each project
 
 ## Connect
 
-[LinkedIn](https://www.linkedin.com/in/syeda-zaina-haider-zaidi)
+[LinkedIn](www.linkedin.com/in/syeda-zaina-haider-zaidi-)
+
